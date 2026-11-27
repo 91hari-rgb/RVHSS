@@ -89,7 +89,7 @@ p { margin: 0 0 1em; }
 .nav-links .only-mobile { display: none; }
 .nav-toggle { display: none; width: 46px; height: 46px; border-radius: 50%; background: var(--soft); border: 0; cursor: pointer; align-items: center; justify-content: center; }
 .nav-toggle svg { width: 22px; height: 22px; stroke: var(--ink); fill: none; stroke-width: 2; stroke-linecap: round; }
-@media (max-width: 1080px) {
+@media (max-width: 1140px) {
   .nav-toggle { display: inline-flex; }
   .nav > .btn { display: none; }
   .nav-links {
@@ -383,3 +383,18 @@ p { margin: 0 0 1em; }
 .site-footer .wrap { display: flex; justify-content: space-between; gap: 16px; flex-wrap: wrap; align-items: center; }
 .site-footer .motto-f { font-family: var(--f-ml); color: #F3B790; font-size: 1rem; }
 .site-footer a { color: #D5D9DC; }
+
+/* Staff portal entry points */
+.site-header .wrap { max-width: 1320px; }
+.nav-links a { white-space: nowrap; }
+.brand-name { white-space: nowrap; }
+.nav-staff { flex: none; width: 46px; height: 46px; border-radius: 50%; background: var(--soft); display: grid; place-items: center; color: var(--ink); transition: background-color .2s; margin-right: -12px; }
+.nav-staff:hover { background: var(--orange-soft); color: var(--orange-deep); }
+.nav-staff svg { width: 20px; height: 20px; stroke: currentColor; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.staff-card { margin-top: 16px; display: grid; grid-template-columns: auto 1fr auto; gap: 20px; align-items: center; background: var(--band-2); border-radius: var(--r-lg); padding: 22px 24px; }
+.staff-card > * { min-width: 0; }
+.staff-icon { width: 52px; height: 52px; border-radius: 14px; background: var(--orange); display: grid; place-items: center; }
+.staff-icon svg { width: 24px; height: 24px; stroke: #fff; fill: none; stroke-width: 1.9; stroke-linecap: round; stroke-linejoin: round; }
+.staff-text h3 { margin-bottom: 4px; }
+.staff-text p { margin: 0; color: #C9CED2; font-size: .94rem; max-width: 70ch; }
+@media (max-width: 700px) { .staff-card { grid-template-columns: 1fr; } }
