@@ -395,3 +395,7 @@ p { margin: 0 0 1em; }
   .story-grid { grid-template-columns: 1fr; }
   .story-grid figure { max-width: 420px; }
 }
+
+.nav-links .mobile-staff { display: none; }
+@media (max-width: 1060px) { .nav-links .mobile-staff { display: block; } }
+.footer-links a { margin: 0 2px; }
