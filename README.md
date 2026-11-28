@@ -58,3 +58,21 @@ Do not enter real student data in demo mode.
 
 Student records are personal data about minors: keep staff passwords private, remove access for
 staff who leave (set `active = false`), and get the management's approval before going live.
+
+## Shareable HTML prototype (`/prototype`)
+
+Two self-contained files with every style, script and photo built in:
+
+- `prototype/rvhss-website.html`: the full website
+- `prototype/rvhss-staff-portal.html`: the staff portal in demo mode
+  (`hm@demo.school` / `teacher@demo.school`, password `demo123`)
+
+Open them by double-clicking, or send them as email or WhatsApp attachments. Keep both files in the
+same folder so the "Staff login" buttons and "School website" link work between them. Fonts and
+the map load when the device is online; everything else works offline.
+
+These files are generated. After changing `index.html`, `assets/` or `portal/`, rebuild them:
+
+```bash
+python3 scripts/build_prototype.py
+```
